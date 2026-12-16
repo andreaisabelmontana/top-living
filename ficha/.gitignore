@@ -1,0 +1,11 @@
+vendor/*
+node_modules/*
+site.json
+assets/img/tmp/properties/large/5xxl2.jpg
+cache/*
+cache
+composer.lock
+.env
+.DS_Store
+views/.DS_Store
+assets/.DS_Store
